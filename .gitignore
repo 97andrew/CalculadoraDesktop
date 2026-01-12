@@ -1,0 +1,37 @@
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache/options
+.vs/
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# NuGet
+*.nupkg
+*.snupkg
+
+# Local user-specific files
+*.csproj.user
+*.vbproj.user
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Compiled binary files
+*.dll
+*.exe
